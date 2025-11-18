@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Great Value Large White Eggs, 12 Count",
+    "price": 1.97
+  },
+  {
+    "id": 3,
+    "title": "Great Value Hickory Smoked Bacon, 12 oz",
+    "price": 5.43
+  },
+  {
+    "id": 4,
+    "title": "Great Value Whole Vitamin D Milk, Gallon, Plastic, Jug, 128 fl oz",
+    "price": 2.68
+  },
+  {
+    "id": 5,
+    "title": "Great Value Sweet Cream Salted Butter, 16 oz Box, 4 Sticks",
+    "price": 3.67
+  },
+  {
+    "id": 6,
+    "title": "Great Value White Sandwich Bread, 20 oz",
+    "price": 1.42
+  },
+  {
+    "id": 2,
+    "title": "80% Lean / 20% Fat Ground Beef Chuck, 1 lb Tray, Fresh, All Natural*",
+    "price": 7.23
+  }
+]
